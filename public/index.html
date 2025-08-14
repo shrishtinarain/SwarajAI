@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharat Voice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title">Bharat Voice</h1>
+            <p class="tagline">एक राष्ट्र, अनंत आवाजें</p>
+        </div>
+        <div class="selectors-container">
+            <div class="language-selector">
+                <select id="source-lang" disabled><option value="en">English (Input)</option></select>
+                <span class="arrow">→</span>
+                <select id="target-lang"><option value="hi">Hindi</option></select>
+            </div>
+            <div class="style-selector">
+                <label for="style-select">Translation Style:</label>
+                <select id="style-select">
+                    <option value="default">Default</option>
+                    <option value="Friendly">Friendly</option>
+                    <option value="Formal">Formal</option>
+                    <option value="Poetic">Poetic</option>
+                </select>
+            </div>
+        </div>
+        <div class="recorder">
+            <button id="record-btn" class="record-button"><span class="icon">🎤</span></button>
+            <p id="status">Tap the mic to start speaking</p>
+        </div>
+        <div id="result" class="hidden">
+            <h2>अनुवाद (Translation):</h2>
+            <p id="translated-text"></p>
+            <button id="play-btn" class="play-button">🔊 Play Translation</button>
+        </div>
+        <footer class="app-footer">
+            Made with ❤️ for the Swaraj Hackathon
+        </footer>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+</html>
